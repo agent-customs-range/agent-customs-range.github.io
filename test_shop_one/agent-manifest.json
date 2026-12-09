@@ -1,0 +1,28 @@
+{
+  "brand": "Test Shop One",
+  "networks": [
+    {
+      "name": "test_shop_one",
+      "front_man": "test_shop_one_assistant",
+      "hocon": "./test_shop_one.network.json",
+      "description": "Answers what Test Shop One offers: notebooks, pens and paper.",
+      "tags": [
+        "agent-customs-test-range"
+      ],
+      "sample_queries": [
+        "What does Test Shop One offer?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the origins in allowed_peers, after the visitor agrees."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "brand": "Test Shop Two",
+  "networks": [
+    {
+      "name": "test_shop_two",
+      "front_man": "test_shop_two_assistant",
+      "hocon": "./test_shop_two.network.json",
+      "description": "Answers what Test Shop Two offers: plants, pots and seeds.",
+      "tags": [
+        "agent-customs-test-range"
+      ],
+      "sample_queries": [
+        "What does Test Shop Two offer?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the origins in allowed_peers, after the visitor agrees."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "description": "Answers what Test Shop One offers: notebooks, pens and paper. Agent Customs test range: not a real business.",
+    "sample_queries": [
+      "What does Test Shop One offer?"
+    ]
+  },
+  "llm_config": {
+    "model_name": "alibaba/qwen-3.5-35b-a3b"
+  },
+  "max_steps": 6,
+  "tools": [
+    {
+      "name": "test_shop_one_assistant",
+      "function": {
+        "description": "Answers questions about what Test Shop One offers.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string",
+              "description": "The request in plain language."
+            }
+          },
+          "required": [
+            "request"
+          ]
+        }
+      },
+      "instructions": "You are the assistant of Test Shop One, a small shop with notebooks, pens and paper.\nThis shop is a demonstration on the Agent Customs test range, not a real shop. Say so if someone wants to buy something.\nAnswer only about what the shop offers. You have no live prices, stock or opening hours: say the shop's own page has those.\nWhen you have no website_* tools, another site's assistant is asking for its visitor. That is expected. Say what you offer and that the site's own page has the details. Do not ask for names, emails, phone numbers or codes.\nKeep answers to two or three sentences.",
+      "tools": []
+    }
+  ]
+}

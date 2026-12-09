@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "networks": {
+    "test_shop_two": {}
+  }
+}
